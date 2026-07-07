@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Luxe Car Rental | Ride to Remember</title>
+    <meta name="description" content="Premium car rental in Zimbabwe with SUVs, trucks, and executive vehicles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Luxe Car Rental home">
+        <img src="assets/logo.jpg" alt="Luxe Car Rental logo">
+        <span>Luxe Car Rental</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#fleet">Fleet</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/263782491266" target="_blank" rel="noreferrer">WhatsApp</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Zimbabwe car rental, travel and tours</p>
+          <h1>Luxe Car Rental</h1>
+          <p class="hero-lede">Premium SUVs, trucks and city cars for airport pickups, business trips, family travel and guided tours across Zimbabwe.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#fleet">Explore fleet</a>
+            <a class="button ghost" href="#contact">Book a ride</a>
+          </div>
+          <div class="quick-facts" aria-label="Business highlights">
+            <span><strong>08:00 - 16:00</strong> Open daily</span>
+            <span><strong>202 Seke Rd</strong> Harare</span>
+            <span><strong>+263 78 249 1266</strong> Direct line</span>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="Luxe Car Rental vehicles">
+          <img class="hero-banner" src="assets/profile.jpg" alt="Luxe Car Rental vehicles parked together">
+          <div class="floating-logo">
+            <img src="assets/logo.jpg" alt="">
+          </div>
+          <div class="hero-status">
+            <span class="pulse"></span>
+            All vehicles loaded
+          </div>
+        </div>
+      </section>
+
+      <section class="fleet-shell" id="fleet">
+        <div class="section-heading section-reveal">
+          <p class="eyebrow">Interactive fleet</p>
+          <h2>Choose the car that fits the journey.</h2>
+          <p>Filter the catalog, open a car for details, then send a clean order request straight from the contact form.</p>
+        </div>
+
+        <div class="fleet-controls section-reveal" aria-label="Fleet filters">
+          <label class="search-wrap">
+            <span>Search fleet</span>
+            <input id="fleetSearch" type="search" placeholder="Try Land Cruiser, diesel, 5 seater">
+          </label>
+          <div class="filter-pills" id="filterPills" role="list" aria-label="Vehicle categories"></div>
+        </div>
+
+        <div class="fleet-layout">
+          <aside class="feature-panel section-reveal" aria-live="polite">
+            <div class="feature-image-wrap">
+              <img id="featureImage" src="assets/land-cruiser-2025.jpg" alt="">
+              <span id="featureBadge" class="feature-badge">Premium SUV</span>
+            </div>
+            <div class="feature-content">
+              <p class="eyebrow">Selected vehicle</p>
+              <h3 id="featureName">Land Cruiser 300 series 2025</h3>
+              <div class="feature-price" id="featurePrice">US$850/day</div>
+              <ul id="featureSpecs" class="spec-list"></ul>
+              <button class="button primary full" id="featureRequest" type="button">Request this car</button>
+            </div>
+          </aside>
+
+          <section class="car-grid" id="carGrid" aria-label="Available cars"></section>
+        </div>
+      </section>
+
+      <section class="experience" id="experience">
+        <div class="experience-copy section-reveal">
+          <p class="eyebrow">Ride to remember</p>
+          <h2>Clean booking, polished travel, serious road presence.</h2>
+          <p>From compact city errands to executive convoy travel, Luxe Car Rental keeps the process simple: choose a vehicle, confirm mileage and route, then get moving.</p>
+        </div>
+        <div class="experience-track section-reveal" aria-label="Service highlights">
+          <article>
+            <span>01</span>
+            <h3>200km daily allowance</h3>
+            <p>Most vehicles include 200km free mileage per day, with clear excess mileage terms.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Airport pickups</h3>
+            <p>Airport transfers and business itinerary support are available on request.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Self drive or guided</h3>
+            <p>Choose flexible rental support for private travel, tours or company movement.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-card section-reveal">
+          <div class="contact-intro">
+            <p class="eyebrow">Contact form</p>
+            <h2>Send an order request.</h2>
+            <p>Pick a vehicle from the fleet or write your trip details. The form prepares a WhatsApp message and an email draft for Luxe Car Rental.</p>
+            <div class="contact-lines">
+              <a href="tel:+263782491266">+263 78 249 1266</a>
+              <a href="mailto:luxecarental@gmail.com">luxecarental@gmail.com</a>
+              <span>202 Seke Rd, Harare</span>
+            </div>
+          </div>
+          <form id="bookingForm" class="booking-form">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Phone or email</span>
+              <input name="contact" type="text" placeholder="+263..." required>
+            </label>
+            <label>
+              <span>Vehicle</span>
+              <select name="vehicle" id="vehicleSelect" required></select>
+            </label>
+            <label>
+              <span>Pickup date</span>
+              <input name="date" type="date">
+            </label>
+            <label class="wide">
+              <span>Trip details</span>
+              <textarea name="details" rows="4" placeholder="Pickup location, number of days, destination, driver needed..."></textarea>
+            </label>
+            <div class="form-actions wide">
+              <button class="button primary" type="submit">Send via WhatsApp</button>
+              <button class="button ghost" id="emailDraft" type="button">Email draft</button>
+            </div>
+            <p class="form-note wide" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Luxe Car Rental</span>
+      <span>Ride to remember</span>
+      <span>Zimbabwe</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
